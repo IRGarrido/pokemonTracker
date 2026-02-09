@@ -2,8 +2,8 @@ import React, { useMemo } from "react";
 import { Button } from "@mui/material";
 import { usePokemonStore } from "../store/usePokemonStore";
 import { useUIStore } from "../store/useUIStore";
-import pokeballIcon from "/images/pokeball.svg";
-import releaseIcon from "/images/releaseIcon.svg";
+import pokeballIcon from "/icons/pokeball.svg";
+import releaseIcon from "/icons/releaseIcon.svg";
 
 const ListComponent = ({ pokemon, iconSrc, type }) => {
   const closeList = useUIStore((state) => state.closeList);
