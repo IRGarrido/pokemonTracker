@@ -1,56 +1,56 @@
 [
   {
     "id": 1,
-    "name": "planta",
+    "name": "grass",
     "baseColor": "#7EA42A",
     "darkColor": "#3D601C",
     "icon": "grassIcon.svg"
   },
   {
     "id": 2,
-    "name": "fogo",
+    "name": "fire",
     "baseColor": "#AB1F22",
     "darkColor": "#5B1E1D",
     "icon": "fireIcon.svg"
   },
   {
     "id": 3,
-    "name": "água",
+    "name": "water",
     "baseColor": "#61B4F6",
     "darkColor": "#3974AE",
     "icon": "waterIcon.svg"
   },
   {
     "id": 4,
-    "name": "lutador",
+    "name": "fighting",
     "baseColor": "#B98D34",
     "darkColor": "#613F1A",
     "icon": "fightingIcon.svg"
   },
   {
     "id": 5,
-    "name": "psíquico",
+    "name": "psychic",
     "baseColor": "#AD4B7A",
     "darkColor": "#9E2A67",
     "icon": "psychicIcon.svg"
   },
   {
     "id": 6,
-    "name": "pedra",
+    "name": "rock",
     "baseColor": "#988452",
     "darkColor": "#5A5430",
     "icon": "rockIcon.svg"
   },
   {
     "id": 7,
-    "name": "eletrico",
+    "name": "eletric",
     "baseColor": "#BBB219",
     "darkColor": "#636114",
     "icon": "electricIcon.svg"
   },
   {
     "id": 8,
-    "name": "gelo",
+    "name": "ice",
     "baseColor": "#779CB6",
     "darkColor": "#047AB7",
     "icon": "iceIcon.svg"

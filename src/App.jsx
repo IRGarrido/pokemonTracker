@@ -1,11 +1,11 @@
 import Tracker from "./components/Tracker";
 import PokemonList from "./components/PokemonList";
 import "./app.css";
-import { BrowserRouter, Routes, Route } from "react-router-dom";
+import { BrowserRouter, Routes, Route } from "react-router";
 import { useEffect } from "react";
 import { usePokemonStore } from "./store/usePokemonStore";
 import Gengar from "/images/gengar.jpg";
-import Menu from "./components/Menu";
+import Home from "./pages/Home/Home";
 
 function App() {
   useEffect(() => {
@@ -19,8 +19,8 @@ function App() {
     <>
       <BrowserRouter>
         <Routes>
-          <Route path="*" element={<Menu />} />
-          <Route path="/" element={<Menu />} />
+          <Route path="*" element={<Home />} />
+          <Route path="/" element={<Home />} />
           <Route path="/tracker" element={<Tracker />} />
         </Routes>
       </BrowserRouter>
