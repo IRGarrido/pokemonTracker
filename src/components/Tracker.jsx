@@ -18,10 +18,10 @@ const Tracker = () => {
       <Box
         className="tracker-container"
         sx={{
-          display: "grid",
-          gridTemplateRows: "12rem auto",
-          minHeight: "100vh",
           width: "100%",
+          height: "100%",
+          display: "flex",
+          flexDirection: "column",
           overflow: "hidden",
         }}
       >
@@ -29,8 +29,11 @@ const Tracker = () => {
         <main
           className="tracker"
           style={{
+            flex: 1,
+            minheight: "0",
             display: "flex",
-            width: "100%",
+            flexDirection: "row",
+            overflow: "hidden",
           }}
         >
           <PokemonImage />

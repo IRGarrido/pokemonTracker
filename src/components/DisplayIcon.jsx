@@ -75,50 +75,50 @@ const DisplayIcon = ({ pokemonType }) => {
     setCurrentPokemon(0);
   }, [caught]);
 
-  return caughtPokemon.length === 0 ? (
+  return (
     <Button
       {...bind()}
-      style={{
+      sx={{
+        width: "max(80%, 144px)",
+        aspectRatio: "1.15/1",
         clipPath: "polygon(0% 50%,25% 0%,75% 0%,100% 50%,75% 100%,25% 100%)",
-        width: "100%",
-        aspectRatio: "1.15 / 1",
-        border: "none",
-        backgroundColor: pokemonType.baseColor,
-        cursor: "pointer",
-        transition: "transform 0.2s",
-      }}
-    >
-      <img
-        src={`/icons/${pokemonType.icon}`}
-        alt={pokemonType.name}
-        style={{
-          width: "50%",
-          height: "50%",
-          objectFit: "contain",
-        }}
-      />
-    </Button>
-  ) : (
-    <Button
-      {...bind()}
-      style={{
-        clipPath: "polygon(0% 50%,25% 0%,75% 0%,100% 50%,75% 100%,25% 100%)",
-        width: "100%",
-        aspectRatio: "1.15 / 1",
-        border: "none",
-        backgroundColor: pokemonType.baseColor,
-        cursor: "pointer",
-        transition: "transform 0.2s",
         display: "flex",
-        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "center",
+        backgroundColor: pokemonType.baseColor,
+        cursor: "pointer",
+        transition: "filter 0.15s ease, transform 0.15s ease",
+        "&:hover": {
+          filter: "brightness(1.3)",
+        },
+        "&:active": {
+          transform: "scale(0.96)",
+        },
       }}
     >
-      <img
-        src={`${pokemonURL}${caughtPokemon[currentPokemon].id}.png`}
-        alt={pokemonType.name}
-        style={{ width: "80%", height: "auto", objectFit: "contain" }}
-      />
-      <SelectionDisplay selection={caughtPokemon} current={currentPokemon} />
+      {caughtPokemon.length === 0 ? (
+        <img
+          src={`/icons/${pokemonType.icon}`}
+          alt={pokemonType.name}
+          style={{
+            width: "50%",
+            height: "50%",
+            objectFit: "contain",
+          }}
+        />
+      ) : (
+        <>
+          <img
+            src={`${pokemonURL}${caughtPokemon[currentPokemon].id}.png`}
+            alt={pokemonType.name}
+            style={{ width: "80%", height: "auto", objectFit: "contain" }}
+          />
+          <SelectionDisplay
+            selection={caughtPokemon}
+            current={currentPokemon}
+          />
+        </>
+      )}
     </Button>
   );
 };

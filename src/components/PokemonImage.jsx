@@ -1,5 +1,6 @@
 import React from "react";
 import { useUIStore } from "../store/useUIStore";
+import { Box } from "@mui/material";
 
 const PokemonImage = ({ imageUrl, pokemonName }) => {
   const trainer = useUIStore((state) => state.trainer);
@@ -8,7 +9,8 @@ const PokemonImage = ({ imageUrl, pokemonName }) => {
       style={{
         display: "flex",
         flexDirection: "column",
-        width: "50%",
+        height: "100%",
+        width: "30%",
         borderRight: "4px solid #F3F0E7",
         flexShrink: 1,
       }}
@@ -21,11 +23,13 @@ const PokemonImage = ({ imageUrl, pokemonName }) => {
           flexDirection: "column",
         }}
       >
-        <img
+        <Box
+          component="img"
           src={trainer.image}
           alt={trainer.main}
-          style={{
+          sx={{
             flexGrow: 1,
+            height: "100%",
             width: "100%",
             objectFit: "cover",
             objectPosition: "center",
@@ -37,8 +41,7 @@ const PokemonImage = ({ imageUrl, pokemonName }) => {
             height: "6rem",
             textAlign: "center",
             fontFamily: "Holtwood One SC, serif",
-            fontSize: "4rem",
-            lineHeight: "150%",
+            fontSize: "1rem",
             textShadow: `
             4px 4px 0 #2A2529,
             -4px -4px  0 #2A2529,
@@ -50,20 +53,6 @@ const PokemonImage = ({ imageUrl, pokemonName }) => {
           {trainer.main}
         </figcaption>
       </figure>
-      <h3
-        style={{
-          backgroundColor: trainer.secundaryColor,
-          height: "6rem",
-          textAlign: "center",
-          lineHeight: "300%",
-          fontSize: "2rem",
-          fontFamily: "Roboto Mono, monospace",
-          textTransform: "uppercase",
-          color: "#FFFFFF",
-        }}
-      >
-        +1 in battle
-      </h3>
     </div>
   );
 };

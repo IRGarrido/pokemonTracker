@@ -8,25 +8,25 @@
   --bg-color: #242323;
   --text-color: #f3f0e7;
 
-  --header-height: clamp(70px, 12vh, 140px);
+  --spacing: 16px;
+
 
   --spacing-xs: clamp(4px, 0.6vw, 8px);
-  --spacing-sm: clamp(8px, 1vw, 12px);
+  --spacing-sm: clamp(8px, 1dvw, 12px);
   --spacing-md: clamp(12px, 1.5vw, 20px);
-  --spacing-lg: clamp(20px, 2vw, 32px);
+  --spacing-lg: clamp(20px, 2dvw, 32px);
 
   --border-radius: 10px;
 }
 
 html {
   font-size: 16px;
-  height: 100%;
 }
 
 body {
-  min-height: 100vh;
+  min-height: 100dvh;
   overflow: hidden;
-
+  overscroll-behavior: none;
   background: var(--bg-color);
   color: var(--text-color);
 
@@ -38,7 +38,7 @@ body {
 
 #root {
   width: 100%;
-  height: 100vh;
+  height: 100dvh;
 
   display: flex;
   justify-content: center;
